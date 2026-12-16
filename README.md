@@ -28,7 +28,7 @@ I learn in the open and document the journey: certifications, hands-on labs, and
 - 🧪 **TryHackMe – SOC Level 1 path** → then **SAL1**
 - 🖥️ **Home lab** — my own SIEM (Wazuh/Splunk): detecting and documenting attacks
 - 🔎 **OSINT** — practice on authorized targets (Gralhix, Bellingcat challenges), done by the rules
-- 🐧 Daily driver: **Arch / Omarchy Linux**
+- 🐧 Daily driver: **Arch Linux**
 
 ---
 
